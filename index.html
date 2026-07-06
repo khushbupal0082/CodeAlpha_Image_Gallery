@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>Image Gallery</h1>
+
+        <p>Explore Beautiful Images</p>
+
+    </header>
+
+    <!-- Filter Buttons -->
+
+    <div class="buttons">
+
+        <button class="active" data-filter="all">All</button>
+
+        <button data-filter="nature">Nature</button>
+
+        <button data-filter="city">City</button>
+
+        <button data-filter="animals">Animals</button>
+
+    </div>
+
+    <!-- Gallery -->
+
+   <div class="gallery">
+
+    <div class="image nature">
+        <img src="images/img1.jpg" alt="Mountain">
+        <div class="overlay">
+            <h3>Mountain</h3>
+        </div>
+    </div>
+
+    <div class="image nature">
+        <img src="images/img2.jpg" alt="Forest">
+        <div class="overlay">
+            <h3>Forest</h3>
+        </div>
+    </div>
+
+    <div class="image city">
+        <img src="images/img3.jpg" alt="City Skyline">
+        <div class="overlay">
+            <h3>City Skyline</h3>
+        </div>
+    </div>
+
+    <div class="image city">
+        <img src="images/img4.jpg" alt="City Street">
+        <div class="overlay">
+            <h3>City Street</h3>
+        </div>
+    </div>
+
+    <div class="image animals">
+        <img src="images/img5.jpg" alt="Dog">
+        <div class="overlay">
+            <h3>Golden Retriever</h3>
+        </div>
+    </div>
+
+    <div class="image animals">
+        <img src="images/img6.jpg" alt="Lion">
+        <div class="overlay">
+            <h3>Majestic Lion</h3>
+        </div>
+    </div>
+
+</div>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img class="lightbox-img" src="" alt="">
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
+
+ <footer>
+    <p>© 2026 Image Gallery | Developed by Khushbu Pal</p>
+</footer>
